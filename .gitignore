@@ -1,0 +1,11 @@
+.env
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+uploads/desain/*
+!uploads/desain/seed_*.png
+uploads/bukti/*
+!uploads/bukti/seed_*.png
+uploads/proof/*
+!uploads/proof/seed_*.png
